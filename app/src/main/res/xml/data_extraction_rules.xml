@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!--
+        TODO: Consider what data to expose via cloud backup.
+        <include .../>
+        <exclude .../>
+        -->
+    </cloud-backup>
+    <device-transfer>
+        <!--
+        TODO: Consider what data to expose via device-to-device transfer.
+        <include .../>
+        <exclude .../>
+        -->
+    </device-transfer>
+</data-extraction-rules>
+
+

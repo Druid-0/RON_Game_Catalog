@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RatingBar Style -->
+    <style name="RatingBarStyle" parent="Widget.AppCompat.RatingBar">
+        <item name="colorControlNormal">@color/text_hint</item>
+        <item name="colorControlActivated">@color/accent</item>
+    </style>
+</resources>
